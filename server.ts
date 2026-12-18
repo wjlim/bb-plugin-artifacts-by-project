@@ -312,7 +312,8 @@ export default async function plugin(bb: BbPluginApi) {
       const projectFlag = argv.indexOf("--project");
       const projectId = projectFlag >= 0 ? argv[projectFlag + 1] : undefined;
       const [command] = argv.filter(
-        (arg, index) => !arg.startsWith("--") && index !== projectFlag + 1,
+        (arg, index) =>
+          !arg.startsWith("--") && (projectFlag < 0 || index !== projectFlag + 1),
       );
       if (command === "sync") {
         const result = await sync(full);
