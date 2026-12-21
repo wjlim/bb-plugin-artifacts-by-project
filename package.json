@@ -13,7 +13,7 @@
     "name": "Artifacts By Project",
     "description": "Browse every Claude artifact created in your bb threads, grouped by bb project.",
     "branding": {
-      "icon": "LayoutGrid"
+      "icon": "./assets/icon.svg"
     },
     "server": "./server.ts",
     "app": "./app.tsx"
